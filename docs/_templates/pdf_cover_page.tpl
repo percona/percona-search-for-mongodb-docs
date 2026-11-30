@@ -7,6 +7,6 @@
 {% if config.site_description %}
 <h1>{{ config.site_description }}</h1>
 {% endif %} 
-<h2>1.79.1-4 (December 2, 2026)</h2>
+<h2>{{ release }} ({{date.1_79_1_4}})</h2>
 <br>
 <br>
