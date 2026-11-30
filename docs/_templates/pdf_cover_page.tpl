@@ -7,6 +7,6 @@
 {% if config.site_description %}
 <h1>{{ config.site_description }}</h1>
 {% endif %} 
-<h2>{{ release }} ({{date.1_79_1_4}})</h2>
+<h2>{{ config.extra.release }} ({{ config.extra.release_date }})</h2>
 <br>
 <br>
