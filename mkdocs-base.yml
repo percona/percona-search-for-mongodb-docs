@@ -231,9 +231,9 @@ nav:
   
   - Release notes:
       - Release notes index: release_notes/index.md
-      - release_notes/1.70.5-3.md
-      - release_notes/1.70.4-2.md 
-      - release_notes/1.70.3-1.md 
+      - "Percona Search for MongoDB 1.70.5-3 (2026-10-29)": release_notes/1.70.5-3.md
+      - "Percona Search for MongoDB 1.70.4-2 (2026-09-03)": release_notes/1.70.4-2.md 
+      - "Percona Search for MongoDB 1.70.3-1 (2026-08-06)": release_notes/1.70.3-1.md 
 
   - Reference:
       - Troubleshooting: troubleshooting.md
